@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the menu at The Spice Theory. Fresh Indian favourites, Chinese food, desserts and more.">
+    <title>The Spice Theory | Good Food, Great Mood</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/offers.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="nav-wrap">
+            <a class="brand" href="#home" aria-label="The Spice Theory home">
+                <span class="brand-mark">✦</span>
+                <span class="brand-name">The <strong>Spice Theory</strong></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#menu">Menu</a>
+                <a class="nav-link" href="#about">About Us</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </nav>
+            <a class="nav-cta" href="#menu">Explore Menu <span>↗</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">A LITTLE SPICE, A LOT OF LOVE</p>
+                <h1>Good food.<br><span>Great mood.</span></h1>
+                <p class="hero-text">A delicious journey through Indian favourites, street-food classics and sweet little treats.</p>
+                <a class="primary-btn" href="#menu">View Our Menu <span>→</span></a>
+                <div class="hero-note"><span class="note-dot"></span> Freshly prepared. Happily served.</div>
+            </div>
+            <div class="hero-photo">
+                <img src="images/general/hero-food.jpg" alt="A rich Indian curry served with fresh naan">
+                <div class="photo-tag"><span>✦</span> Made with passion</div>
+            </div>
+            <div class="hero-decoration">TASTE<br>THE<br>JOY</div>
+        </section>
+
+        <section class="welcome-strip">
+            <span>✦ FRESH INGREDIENTS</span><span>✦ BIG FLAVOURS</span><span>✦ GOOD TIMES</span>
+        </section>
+
+        <section class="menu-section section-wrap" id="menu">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR FAVOURITE</p>
+                    <h2>Explore our <span>menu</span></h2>
+                </div>
+                <p class="section-intro">From the first bite to the last sip, there's something for every craving.</p>
+            </div>
+
+            <div class="menu-tools">
+                <div class="category-list" id="categoryButtons">
+                    <button class="category-btn selected" data-category="All">All Items</button>
+                    <button class="category-btn" data-category="Starters">Starters</button>
+                    <button class="category-btn" data-category="Main Course">Main Course</button>
+                    <button class="category-btn" data-category="Chinese">Chinese</button>
+                    <button class="category-btn" data-category="Fast Food">Fast Food</button>
+                    <button class="category-btn" data-category="Desserts">Desserts</button>
+                    <button class="category-btn" data-category="Beverages">Beverages</button>
+                </div>
+                <label class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="foodSearch" placeholder="Search your favourite food..." aria-label="Search food">
+                </label>
+            </div>
+            <p class="results-line" id="resultsLine">Showing all delicious options</p>
+            <div class="food-grid" id="foodGrid"></div>
+            <p class="no-results" id="noResults" hidden>No food items found. Try another search.</p>
+        </section>
+
+        <section class="offer-section section-wrap" id="offers">
+            <div class="offer-copy">
+                <p class="eyebrow">A LITTLE EXTRA HAPPINESS</p>
+                <h2>Good food is<br><span>better together.</span></h2>
+                <p>Make your meal a moment to remember with our hand-picked combo offers.</p>
+                <a class="primary-btn" href="#special-offers">See today's offers <span>→</span></a>
+            </div>
+            <div class="offer-card" id="special-offers">
+                <div class="offer-image"><img src="images/general/offer-food.jpg" alt="Indian curry and naan combo"></div>
+                <div class="offer-info">
+                    <span class="offer-label">HOUSE SPECIAL</span>
+                    <h3>Dinner Combo for Two</h3>
+                    <p>2 Main Courses + 1 Starter + 2 Drinks</p>
+                    <div class="offer-price"><del>₹899</del><strong>₹699</strong><span>Save 22%</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section section-wrap" id="about">
+            <div class="about-image"><img src="images/general/restaurant.jpg" alt="Warm and welcoming restaurant dining space"></div>
+            <div class="about-copy">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>More than a meal.<br><span>A feeling.</span></h2>
+                <p>At The Spice Theory, we bring people together over food made with care. Our menu celebrates the familiar flavours of India while leaving room for a little adventure.</p>
+                <p>Whether it's a quick bite with friends or a relaxed family dinner, there's always a place for you at our table.</p>
+                <div class="about-points"><span>✦ Freshly prepared</span><span>✦ Made to share</span></div>
+            </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact">
+            <div class="section-heading">
+                <div><p class="eyebrow">WE'D LOVE TO SEE YOU</p><h2>Come say <span>hello.</span></h2></div>
+                <p class="section-intro">Questions, feedback or planning a visit? Drop us a message.</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-details">
+                    <div class="contact-item"><span class="contact-icon">⌖</span><div><strong>Find us</strong><p>123 Foodie Lane, New Delhi, India</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">☎</span><div><strong>Call us</strong><p>+91 98765 43210</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">✉</span><div><strong>Email us</strong><p>hello@thespicetheory.com</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">◷</span><div><strong>Opening hours</strong><p>Monday – Sunday, 11 AM – 11 PM</p></div></div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <h3>Send us a message</h3>
+                    <label for="customerName">Your name</label>
+                    <input type="text" id="customerName" placeholder="Enter your name">
+                    <small class="error-text" id="nameError"></small>
+                    <label for="customerEmail">Email address</label>
+                    <input type="email" id="customerEmail" placeholder="you@example.com">
+                    <small class="error-text" id="emailError"></small>
+                    <label for="customerMessage">Your message</label>
+                    <textarea id="customerMessage" rows="4" placeholder="Tell us what's on your mind..."></textarea>
+                    <small class="error-text" id="messageError"></small>
+                    <button class="primary-btn form-submit" type="submit">Send Message <span>→</span></button>
+                    <p class="form-status" id="formStatus" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span class="brand-name">The <strong>Spice Theory</strong></span></a>
+        <p>Good food. Great mood. Always.</p>
+        <div class="footer-links"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+        <small>© 2026 The Spice Theory. Sample restaurant website for an academic project.</small>
+    </footer>
+
+    <div class="modal" id="foodModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalName">
+            <button class="modal-close" id="modalClose" aria-label="Close details">×</button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-text">
+                <span class="food-category" id="modalCategory"></span>
+                <h2 id="modalName"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-bottom"><strong id="modalPrice"></strong><span id="modalDiet"></span><span id="modalSpice"></span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/menu-data.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
