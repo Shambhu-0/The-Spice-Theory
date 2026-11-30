@@ -1,0 +1,23 @@
+/* MEMBER 4: Special offers, contact form finishing touches and small UI details */
+.offer-section { display: grid; grid-template-columns: 0.8fr 1.2fr; align-items: center; gap: 45px; padding: 55px; background: linear-gradient(120deg, #3a2111, #1c120c); border: 1px solid #6b4322; border-radius: 18px; }
+.offer-copy > p:not(.eyebrow) { color: var(--muted); margin: 16px 0 22px; }
+.offer-card { display: grid; grid-template-columns: 1fr 1fr; align-items: center; background: #170f0a; border: 1px solid #8b5726; border-radius: 13px; overflow: hidden; }
+.offer-image { height: 245px; }
+.offer-image img { width: 100%; height: 100%; object-fit: cover; }
+.offer-info { padding: 22px; }
+.offer-label { color: var(--orange); font-size: 10px; letter-spacing: 2px; font-weight: bold; }
+.offer-info h3 { font: bold 23px Georgia, serif; margin: 10px 0; }
+.offer-info p { color: var(--muted); font-size: 13px; }
+.offer-price { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.offer-price del { color: #9c8c7b; }
+.offer-price strong { color: var(--gold); font-size: 25px; }
+.offer-price span { color: #1c160b; background: var(--gold); border-radius: 15px; padding: 4px 8px; font-size: 10px; font-weight: bold; }
+@media (max-width: 850px) {
+    .offer-section { grid-template-columns: 1fr; padding: 30px; }
+}
+@media (max-width: 560px) {
+    .offer-section { padding: 22px; }
+    .offer-card { grid-template-columns: 1fr; }
+    .offer-image { height: 190px; }
+    .offer-info { padding: 18px; }
+}
